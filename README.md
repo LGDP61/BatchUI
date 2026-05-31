@@ -6,7 +6,8 @@
 
 A visual batch processing software
 > BatchUI aims to integrate commonly used batch processing instructions in Windows into the UI interface for users to use.
-**BatchUI may delete your files at your own risk. **
+
+**BatchUI may delete your files at your own risk.**
 
 Feature Overview
 
