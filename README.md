@@ -5,16 +5,16 @@
 -----
 
 A visual batch processing software
-> BatchUI旨在将Windows常用的批处理指令整合到UI界面中，以便用户使用。
-**BatchUI可能会删除你的文件，责任自负。**
+> BatchUI aims to integrate commonly used batch processing instructions in Windows into the UI interface for users to use.
+**BatchUI may delete your files at your own risk. **
 
-功能简介
+Feature Overview
 
-## 复制指令
-设置复制路径与粘贴路径，根据后缀、日期、大小进行分类，并设置执行仅一次或定时循环执行
+## Copy instruction
+Set the copy and paste paths, classify them based on suffix, date, and size, and set them to be executed only once or in a timed loop
 
-## 删除指令
-设置删除路径，根据后缀、日期、大小分类，并设置执行仅一次或定时循环执行
+## Delete instruction
+Set the deletion path, classify based on suffix, date, and size, and set to execute only once or in a timed loop
 
-## 定时关机
-设置定时关机时长与取消定时关机
+## Timed shutdown
+Set timed shutdown duration and cancel timed shutdown
